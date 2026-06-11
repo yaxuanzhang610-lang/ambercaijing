@@ -1,0 +1,6 @@
+{
+  "name": "Alibaba Finance Talent Map & Analytics",
+  "description": "阿里巴巴财经线战区地图：融合阿里最新组织大变革（如通义与未来生活实验室合并为Token Foundry事业部），帮助HR与Recruiter持续挖猎、激活高端大算力产研FP&A及折旧中台财务总监，制定招聘与防御战策。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
